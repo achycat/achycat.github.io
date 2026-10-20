@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0c1112">
+<meta name="description" content="Leon 的個人資安實驗室。容器安全、自動化維運、自製靶機與滲透測試學習紀錄。">
+<title>Leon / Security Lab — 容器安全與自動化維運</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<script src="script.js" defer></script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">跳至主要內容</a>
+<header class="header"><div class="wrap header-inner">
+  <a class="brand" href="index.html" aria-label="Achycat 首頁"><span class="brand-mark" aria-hidden="true"><img src="logo.svg" width="36" height="36" alt=""></span><span class="brand-name">Achycat</span></a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="開啟導覽選單"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <nav class="nav" id="primary-nav" aria-label="主要導覽"><a aria-current="page" href="index.html">首頁</a><a href="about.html">關於我</a><a href="projects.html">靶機作品</a><a href="writing.html">研究與筆記</a><a href="activities.html">活動紀錄</a><a href="certifications.html">證照學習</a><a class="nav-contact" href="contact.html">聯絡我 <span aria-hidden="true">↗</span></a></nav>
+</div></header>
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title"><div class="wrap hero-grid">
+    <div><p class="eyebrow">Leon's personal security lab</p><h1 id="hero-title">嗨，我是 <span class="name">Leon</span><span class="full-stop">.</span></h1><p class="hero-subtitle">從維運出發，<br>深入系統的安全邊界。</p><p class="hero-description">專注容器安全與自動化維運，持續探索滲透測試。<br>在這裡，記錄研究、打造靶機，也分享一路上的學習。</p><div class="actions"><a class="button button-primary" href="projects.html">探索靶機作品 <span class="arrow" aria-hidden="true">↗</span></a><a class="button" href="about.html">認識我 <span class="arrow" aria-hidden="true">↓</span></a></div><div class="hero-tags" aria-label="技術領域"><span>Container Security</span><span>Ansible</span><span>Linux</span><span>Kubernetes</span></div></div>
+    <div class="terminal" role="img" aria-label="研究環境概念圖：Linux 主機上運行 Kubernetes 研究容器與 Ansible 自動化容器。僅為專長領域示意，非即時系統狀態。">
+      <div class="terminal-top"><span class="terminal-dots"><i></i><i></i><i></i></span><span>leon@security-lab: ~</span><span>01 / ENV</span></div>
+      <div class="terminal-body"><div class="terminal-command"><b>❯</b> explore --boundary container</div><div class="topology"><span class="boundary-label">RESEARCH ENVIRONMENT</span>
+        <div class="host"><svg class="host-icon" width="25" height="25" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="5" y="5" width="22" height="9" rx="1"/><rect x="5" y="18" width="22" height="9" rx="1"/><path d="M9 9.5h2m-2 13h2M21 9.5h2m-2 13h2"/></svg><div><div class="host-title">linux-host</div><div class="host-detail">SYSTEM / CONTAINER BOUNDARY</div></div><span class="node-status"></span></div><div class="branches"></div>
+        <div class="pods"><div class="pod"><svg width="29" height="30" viewBox="0 0 32 34" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="m16 2 13 7.5v15L16 32 3 24.5v-15L16 2Z"/><path d="m3 9.5 13 8 13-8M16 17.5V32m-7-26 14 8v14"/></svg><div class="pod-name">k8s-research</div><div class="pod-type">CONTAINER SECURITY</div></div><div class="pod"><svg width="29" height="30" viewBox="0 0 32 34" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="m16 2 13 7.5v15L16 32 3 24.5v-15L16 2Z"/><path d="m3 9.5 13 8 13-8M16 17.5V32m-7-26 14 8v14"/></svg><div class="pod-name">ansible-ops</div><div class="pod-type">AUTOMATION</div></div></div><div class="topology-caption">// understand the boundary.</div>
+      </div><div class="terminal-output">learning → testing → documenting</div></div><div class="terminal-bottom"><span>CONCEPTUAL LAB TOPOLOGY</span><span class="accent">BUILD. BREAK. UNDERSTAND.</span></div>
+    </div>
+  </div><div class="wrap hero-foot"><span><i aria-hidden="true"></i> CURRENT FOCUS / 滲透測試 · CPTS 準備中</span><a class="hero-foot-link" href="https://github.com/achycat" target="_blank" rel="noopener noreferrer">GITHUB / @ACHYCAT <span aria-hidden="true">↗</span><span class="sr-only">（另開分頁）</span></a></div></section><section class="content-section"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Explore the lab</p><h2>選一個方向，深入探索。</h2></div><span class="section-note">RESEARCH / BUILD / SHARE</span></div><div class="directory"><a class="directory-link" href="about.html"><span class="directory-index">01 / ABOUT</span><span class="directory-arrow" aria-hidden="true">↗</span><h3>關於我</h3><p>從自動化維運到容器安全，認識我的實務經驗與研究方向。</p></a>
+<a class="directory-link" href="projects.html"><span class="directory-index">02 / PROJECTS</span><span class="directory-arrow" aria-hidden="true">↗</span><h3>靶機作品</h3><p>探索自製 K8s 容器逃脫靶機，以及背後的設計思路。</p></a>
+<a class="directory-link" href="writing.html"><span class="directory-index">03 / WRITING</span><span class="directory-arrow" aria-hidden="true">↗</span><h3>研究與筆記</h3><p>鐵人賽技術文章、漏洞研究與滲透測試學習紀錄。</p></a>
+<a class="directory-link" href="activities.html"><span class="directory-index">04 / ACTIVITIES</span><span class="directory-arrow" aria-hidden="true">↗</span><h3>活動紀錄</h3><p>研討會、社群交流與分享心得的整理空間。</p></a>
+<a class="directory-link" href="certifications.html"><span class="directory-index">05 / CERTIFICATIONS</span><span class="directory-arrow" aria-hidden="true">↗</span><h3>證照與學習</h3><p>記錄 CPTS 準備過程，以及未來的學習里程碑。</p></a>
+<a class="directory-link" href="contact.html"><span class="directory-index">06 / CONTACT</span><span class="directory-arrow" aria-hidden="true">↗</span><h3>聯絡我</h3><p>透過 GitHub、iThome 或 Email，開始一次技術交流。</p></a></div></div></section>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><span>© <span id="year">2026</span> LEON / SECURITY LAB</span><div class="footer-links"><a href="https://github.com/achycat" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only">（另開分頁）</span></a><a href="https://ithelp.ithome.com.tw/users/20114733" target="_blank" rel="noopener noreferrer">iThome<span class="sr-only">（另開分頁）</span></a><a href="mailto:achycat1651@gmail.com">Email</a></div><a class="back-top" href="#top">BACK TO TOP ↑</a><span class="footer-note">在授權環境中探索，在分享中持續學習。</span></div></footer>
+<noscript><style>@media(max-width:900px){.menu-toggle{display:none}.nav{position:static;display:flex;flex-direction:row;flex-wrap:wrap;border:0;padding:0;background:transparent;box-shadow:none}.header-inner{height:auto;min-height:68px;flex-wrap:wrap;padding-block:14px;gap:10px}.nav a{padding:6px 10px;font-size:14px}.nav .nav-contact{margin:0;padding:6px 10px}.nav a[aria-current=page]:not(.nav-contact):after{display:none}html{scroll-padding-top:220px}}</style></noscript>
+</body>
+</html>
