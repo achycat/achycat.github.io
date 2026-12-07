@@ -10,9 +10,8 @@
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <script src="script.js" defer></script>
 <style>
-.container-boundary-art{grid-template-rows:auto 1fr auto;gap:16px;padding:22px clamp(16px,3vw,28px)}
-.container-boundary-art .project-art-label,.container-boundary-art .project-art-caption{position:relative;inset:auto;justify-self:start}
-.container-boundary-art svg{width:min(100%,350px);max-width:none;height:auto}
+.container-boundary-art{grid-template-rows:1fr;padding:22px clamp(16px,3vw,28px)}
+.container-boundary-art svg{width:min(100%,380px);max-width:none;height:auto}
 </style>
 </head>
 <body id="top">
@@ -27,38 +26,43 @@
     
     <!-- 編輯區：補上確認後的難度、部署方式、原始碼與下載網址，再將對應 span 改為 a。 -->
     <article class="project reveal"><div class="project-info"><div class="project-top"><span class="status-label">自製靶機</span><span>CONTAINER / KUBERNETES</span></div><h3>K8s 容器逃脫靶機</h3><p class="project-description">為容器安全研討會設計的實作靶機，聚焦 Kubernetes 容器逃脫情境，探索容器與主機之間的安全邊界。</p><dl class="project-specs"><div><dt>研究主題</dt><dd>容器逃脫 / 安全邊界</dd></div><div><dt>難度</dt><dd>待補充</dd></div><div><dt>部署方式</dt><dd>待補充</dd></div><div><dt>設計筆記與解答</dt><dd>內容整理中</dd></div></dl><div class="expertise"><span class="tag">Kubernetes</span><span class="tag">Linux</span><span class="tag">Container Escape</span></div><div class="unavailable-actions" aria-label="靶機資源待補"><span class="unavailable" aria-disabled="true">原始碼 <small>待補連結</small></span><span class="unavailable" aria-disabled="true">下載靶機 <small>尚未提供</small></span></div></div>
-      <div class="project-art container-boundary-art" role="img" aria-label="容器安全邊界分析概念圖。半透明正立方體代表容器，綠色掃描切面穿過容器，用來示意檢視容器內部的程序與隔離邊界。">
-        <span class="project-art-label">LAB / CONTAINER ANALYSIS</span>
-        <svg width="350" height="286" viewBox="0 0 350 286" fill="none" aria-hidden="true" focusable="false" font-family="system-ui, sans-serif">
-          <defs>
-            <linearGradient id="cube-shell-top" x1="169" y1="29" x2="169" y2="129" gradientUnits="userSpaceOnUse"><stop stop-color="#75eac0" stop-opacity=".24"/><stop offset="1" stop-color="#75eac0" stop-opacity=".045"/></linearGradient>
-            <linearGradient id="cube-scan-plane" x1="78" y1="130" x2="260" y2="132" gradientUnits="userSpaceOnUse"><stop stop-color="#3ad4a1" stop-opacity=".15"/><stop offset=".55" stop-color="#7ff5cb" stop-opacity=".38"/><stop offset="1" stop-color="#a1ffe0" stop-opacity=".61"/></linearGradient>
-          </defs>
-          <path d="M28 52V32h20m254 0h20v20M28 231v20h20m254 0h20v-20" stroke="#55766a" stroke-width="1.25"/>
-          <path d="M53 140h244M169 16v232" stroke="#527e6d" stroke-opacity=".32" stroke-dasharray="2 6"/>
-          <path d="M169 53 263 107 169 161 75 107Z" fill="none" stroke="#56786c" stroke-opacity=".3"/>
-          <path d="M169 231 263 177 169 123 75 177Z" fill="#0d1c17" fill-opacity=".4" stroke="#44685a" stroke-dasharray="4 6"/>
-          <path d="m169 30 84 48.5V175.5L169 224l-84-48.5v-97Z" fill="#122c23" fill-opacity=".67"/>
-          <path d="m169 30 84 48.5-84 48.5-84-48.5Z" fill="url(#cube-shell-top)"/>
-          <path d="M85 78.5 169 127v97l-84-48.5Zm168 0L169 127v97l84-48.5Z" fill="#50ae8b" fill-opacity=".10"/>
-          <path d="M169 30v97l-84 48.5m84-48.5 84 48.5" stroke="#8feac8" stroke-opacity=".34" stroke-dasharray="4 5"/>
-          <path d="m169 86 84 48.5-84 48.5-84-48.5Z" fill="url(#cube-scan-plane)" stroke="#a2fce0" stroke-width="1.6" stroke-linejoin="round"/>
-          <path d="m106 146.6 84-48.5m-63 60.6 84-48.5m-63 60.6 84-48.5m-84-24.2 84 48.5m-105-36.4 84 48.5m-105-36.4 84 48.5" stroke="#a2fce0" stroke-opacity=".47" stroke-width="1"/>
-          <path d="m169 119 26 15-26 15-26-15Z" fill="#123628" stroke="#b1ffe6" stroke-width="1.4"/>
-          <circle cx="169" cy="134" r="3.5" fill="#d7fff1"/>
-          <path d="m169 111 40 23-40 23-40-23Z" stroke="#b1ffe6" stroke-width="1.15" stroke-dasharray="3 4"/>
-          <path d="m169 30 84 48.5V175.5L169 224l-84-48.5v-97Zm-84 48.5 84 48.5 84-48.5M169 127v97" stroke="#9cf1d2" stroke-width="1.75" stroke-linejoin="round"/>
-          <path d="M96 168v-13l10 5.7m26 14.8 10 5.8v13m60-12 10-5.8m9-5 10-5.8m-29 25 18-10.4" stroke="#a4dec9" stroke-opacity=".7" stroke-width="1.35" stroke-linecap="round"/>
-          <path d="M101 69 79 56H41m212 78.5h24l20 17v36" stroke="#a5d7c4" stroke-width="1.25" stroke-linejoin="round"/>
-          <circle cx="101" cy="69" r="3.3" fill="#a8f3d8"/>
-          <circle cx="253" cy="134.5" r="4" fill="#c4ffea"/>
-          <text x="41" y="48" fill="#e1f3eb" font-size="15" font-weight="650">容器外殼</text>
-          <text x="322" y="206" fill="#b8ffe8" font-size="15" font-weight="650" text-anchor="end">掃描切面</text>
-          <path d="M113 253h12m3 0h4m86 0h4m3 0h12" stroke="#78b5a0" stroke-width="1.4" stroke-linecap="round"/>
-          <text x="175" y="276" fill="#b6d6c9" font-size="14" text-anchor="middle" letter-spacing="1.2">容器隔離邊界分析</text>
-        </svg>
-        <span class="project-art-caption">檢視容器內部程序與隔離邊界<br>研究示意，非即時掃描</span>
-      </div>
+      <div class="project-art container-boundary-art" role="img" aria-label="容器安全邊界研究：正立方體外殼展開成半透明側板、分層電路與帶鎖盾牌的安全核心。"><svg xmlns="http://www.w3.org/2000/svg" width="380" height="366" viewBox="0 0 380 366" fill="none" aria-hidden="true" focusable="false">
+<defs>
+ <linearGradient id="expl-glass" x2="1" y2="1"><stop stop-color="#78d3b4" stop-opacity=".42"/><stop offset=".52" stop-color="#224638" stop-opacity=".75"/><stop offset="1" stop-color="#4aa687" stop-opacity=".48"/></linearGradient>
+ <linearGradient id="expl-shield" x2="0" y2="1"><stop stop-color="#2e6e57"/><stop offset=".62" stop-color="#17382e"/><stop offset="1" stop-color="#3b8e71"/></linearGradient>
+ <radialGradient id="expl-aura"><stop stop-color="#55dfae" stop-opacity=".24"/><stop offset="1" stop-color="#55dfae" stop-opacity="0"/></radialGradient>
+ <pattern id="expl-grid" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M12 0H0v12" stroke="#a8f2d8" opacity=".17" stroke-width=".6"/></pattern>
+</defs>
+<ellipse cx="190" cy="237" rx="172" ry="116" fill="url(#expl-aura)"/>
+<g stroke="#79c6aa" stroke-width="1">
+ <ellipse cx="190" cy="290" rx="166" ry="57" opacity=".24"/><ellipse cx="190" cy="290" rx="151" ry="49" stroke-dasharray="1 5" opacity=".53"/><ellipse cx="190" cy="290" rx="129" ry="39" opacity=".24"/>
+ <path d="M29 303c15 19 51 32 91 38m140 0c40-6 77-19 91-38" stroke-width="2.2" opacity=".66"/>
+</g>
+<path d="M190 18v308M96 58v247m188-247v247M45 99l51-41m188 0 51 41M45 237l51 68m188 0 51-68" stroke="#88e7c5" stroke-dasharray="2 5" opacity=".47"/>
+<path d="m43 99 59 30v139l-59-30zM337 99l-59 30v139l59-30z" fill="url(#expl-glass)" stroke="#a2e8cf" stroke-width="1.35" stroke-linejoin="round"/>
+<path d="m50 111 44 23v120l-44-23zm280 0-44 23v120l44-23z" stroke="#85d6bb" stroke-opacity=".35"/>
+<path d="m57 135 13 7v25l12 6v36m-25-37 15 8v36m251-81-13 7v25l-12 6v36m25-37-15 8v36" stroke="#77d5b5" stroke-opacity=".63"/>
+<g fill="#aaffdf"><circle cx="82" cy="209" r="2"/><circle cx="72" cy="216" r="2"/><circle cx="298" cy="209" r="2"/><circle cx="308" cy="216" r="2"/></g>
+<g transform="translate(190 288)"><path d="m-94 0 94 47 94-47v14l-94 47-94-47z" fill="#285146" stroke="#83e4c0" stroke-width="1"/><path d="M0 47v14" stroke="#83e4c0" opacity=".65"/><path d="m0-47 94 47 -94 47 -94-47z" fill="url(#expl-glass)" stroke="#83e4c0" stroke-width="1.3" stroke-linejoin="round"/></g>
+<g transform="translate(112 253)"><path d="m0-14 8 4v9l-8 4-8-4v-9z" fill="#326c58" stroke="#75cdb0" stroke-width=".7"/><path d="m-8-10 8 4 8-4m-8 4v9" stroke="#b3ffdb" opacity=".55" stroke-width=".7"/></g><g transform="translate(130 245)"><path d="m0-14 8 4v9l-8 4-8-4v-9z" fill="#326c58" stroke="#75cdb0" stroke-width=".7"/><path d="m-8-10 8 4 8-4m-8 4v9" stroke="#b3ffdb" opacity=".55" stroke-width=".7"/></g><g transform="translate(143 263)"><path d="m0-14 8 4v9l-8 4-8-4v-9z" fill="#326c58" stroke="#75cdb0" stroke-width=".7"/><path d="m-8-10 8 4 8-4m-8 4v9" stroke="#b3ffdb" opacity=".55" stroke-width=".7"/></g><g transform="translate(169 239)"><path d="m0-14 8 4v9l-8 4-8-4v-9z" fill="#326c58" stroke="#75cdb0" stroke-width=".7"/><path d="m-8-10 8 4 8-4m-8 4v9" stroke="#b3ffdb" opacity=".55" stroke-width=".7"/></g><g transform="translate(107 269)"><path d="m0-14 8 4v9l-8 4-8-4v-9z" fill="#326c58" stroke="#75cdb0" stroke-width=".7"/><path d="m-8-10 8 4 8-4m-8 4v9" stroke="#b3ffdb" opacity=".55" stroke-width=".7"/></g><g transform="translate(128 279)"><path d="m0-14 8 4v9l-8 4-8-4v-9z" fill="#326c58" stroke="#75cdb0" stroke-width=".7"/><path d="m-8-10 8 4 8-4m-8 4v9" stroke="#b3ffdb" opacity=".55" stroke-width=".7"/></g><g transform="translate(155 283)"><path d="m0-14 8 4v9l-8 4-8-4v-9z" fill="#326c58" stroke="#75cdb0" stroke-width=".7"/><path d="m-8-10 8 4 8-4m-8 4v9" stroke="#b3ffdb" opacity=".55" stroke-width=".7"/></g><g transform="translate(229 241)"><path d="m0-14 8 4v9l-8 4-8-4v-9z" fill="#326c58" stroke="#75cdb0" stroke-width=".7"/><path d="m-8-10 8 4 8-4m-8 4v9" stroke="#b3ffdb" opacity=".55" stroke-width=".7"/></g><g transform="translate(244 258)"><path d="m0-14 8 4v9l-8 4-8-4v-9z" fill="#326c58" stroke="#75cdb0" stroke-width=".7"/><path d="m-8-10 8 4 8-4m-8 4v9" stroke="#b3ffdb" opacity=".55" stroke-width=".7"/></g><g transform="translate(267 266)"><path d="m0-14 8 4v9l-8 4-8-4v-9z" fill="#326c58" stroke="#75cdb0" stroke-width=".7"/><path d="m-8-10 8 4 8-4m-8 4v9" stroke="#b3ffdb" opacity=".55" stroke-width=".7"/></g><g transform="translate(232 279)"><path d="m0-14 8 4v9l-8 4-8-4v-9z" fill="#326c58" stroke="#75cdb0" stroke-width=".7"/><path d="m-8-10 8 4 8-4m-8 4v9" stroke="#b3ffdb" opacity=".55" stroke-width=".7"/></g><g transform="translate(211 285)"><path d="m0-14 8 4v9l-8 4-8-4v-9z" fill="#326c58" stroke="#75cdb0" stroke-width=".7"/><path d="m-8-10 8 4 8-4m-8 4v9" stroke="#b3ffdb" opacity=".55" stroke-width=".7"/></g><g transform="translate(250 278)"><path d="m0-14 8 4v9l-8 4-8-4v-9z" fill="#326c58" stroke="#75cdb0" stroke-width=".7"/><path d="m-8-10 8 4 8-4m-8 4v9" stroke="#b3ffdb" opacity=".55" stroke-width=".7"/></g>
+<g transform="translate(190 230)"><path d="m-97 0 97 48.5 97-48.5v8l-97 48.5-97-48.5z" fill="#285146" stroke="#83e4c0" stroke-width="1"/><path d="M0 48.5v8" stroke="#83e4c0" opacity=".65"/><path d="m0-48.5 97 48.5 -97 48.5 -97-48.5z" fill="#214c3e" stroke="#83e4c0" stroke-width="1.3" stroke-linejoin="round"/></g>
+<path d="m190 182 97 48-97 48-97-48z" fill="url(#expl-grid)" opacity=".7"/>
+<path d="m113 232 25-12 17 8 12-6m-38 24 26-13 17 8 16-8m79-1-25-12-17 8-12-6m38 24-26-13-17 8-16-8m-16 26 14-7 14 7" stroke="#81e6c2" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#b0ffe0"><circle cx="113" cy="232" r="2"/><circle cx="129" cy="246" r="2"/><circle cx="267" cy="232" r="2"/><circle cx="251" cy="246" r="2"/></g>
+<ellipse cx="190" cy="189" rx="69" ry="21" transform="rotate(-7 190 189)" stroke="#76d9b5" stroke-width="1.1" stroke-dasharray="3 5" opacity=".75"/>
+<ellipse cx="190" cy="180" rx="83" ry="27" transform="rotate(-7 190 180)" stroke="#85e6c3" stroke-width="1.1" opacity=".43"/>
+<path d="M190 128c12 10 24 14 39 16v24c0 26-15 44-39 56-24-12-39-30-39-56v-24c15-2 27-6 39-16Z" fill="url(#expl-shield)" stroke="#aaf5d8" stroke-width="2"/>
+<path d="M190 138c10 8 20 11 30 13v17c0 20-10 35-30 46-20-11-30-26-30-46v-17c10-2 20-5 30-13Z" stroke="#86d2ba" stroke-opacity=".58"/>
+<path d="M180 168v-5a10 10 0 1 1 20 0v5" stroke="#bdffe6" stroke-width="2.8" stroke-linecap="round"/>
+<rect x="176" y="168" width="28" height="22" rx="4" fill="#9ef1d3"/>
+<path d="M190 176v6" stroke="#16372c" stroke-width="2.8" stroke-linecap="round"/><circle cx="190" cy="176" r="2.6" fill="#16372c"/>
+<g transform="translate(190 98)"><path d="m-88 0 88 44 88-44v6l-88 44-88-44z" fill="#285146" stroke="#83e4c0" stroke-width="1"/><path d="M0 44v6" stroke="#83e4c0" opacity=".65"/><path d="m0-44 88 44 -88 44 -88-44z" fill="#255346" stroke="#83e4c0" stroke-width="1.3" stroke-linejoin="round"/></g>
+<path d="m190 54 88 44-88 44-88-44Z" fill="url(#expl-grid)"/>
+<path d="m116 98 45-9 29 19 28-20 46 10m-104-18 30 15 30-17m-59 11 4 24 25 16 25-16 3-25" stroke="#a1ecd0" stroke-width=".85" opacity=".65"/>
+<g fill="#b4f8df"><circle cx="116" cy="98" r="2"/><circle cx="161" cy="89" r="2"/><circle cx="190" cy="108" r="2"/><circle cx="218" cy="88" r="2"/><circle cx="264" cy="98" r="2"/></g>
+<g transform="translate(190 53)"><path d="m-94 0 94 47 94-47v12l-94 47-94-47z" fill="#285146" stroke="#a3ecd0" stroke-width="1"/><path d="M0 47v12" stroke="#a3ecd0" opacity=".65"/><path d="m0-47 94 47 -94 47 -94-47z" fill="url(#expl-glass)" stroke="#a3ecd0" stroke-width="1.3" stroke-linejoin="round"/></g>
+<path d="m110 53 80-40 80 40-80 40z" stroke="#b8f2dc" stroke-opacity=".44"/>
+</svg></div>
     </article><div class="future-project"><span class="plus" aria-hidden="true">+</span><p><strong>下一個實驗，留在這裡。</strong> 更多自製靶機與專案的位置已保留。</p><span class="mono">RESERVED / NEXT LAB</span></div>
   </div></section><nav class="wrap page-step" aria-label="相鄰頁面"><a href="about.html"><span aria-hidden="true">←</span> 關於我</a><a href="writing.html">研究與筆記 <span aria-hidden="true">→</span></a></nav>
 </main>
