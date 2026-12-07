@@ -9,6 +9,11 @@
 <link rel="stylesheet" href="styles.css">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <script src="script.js" defer></script>
+<style>
+.container-boundary-art{grid-template-rows:auto 1fr auto;gap:16px;padding:22px clamp(16px,3vw,28px)}
+.container-boundary-art .project-art-label,.container-boundary-art .project-art-caption{position:relative;inset:auto;justify-self:start}
+.container-boundary-art svg{width:min(100%,350px);max-width:none;height:auto}
+</style>
 </head>
 <body id="top">
 <a class="skip-link" href="#main">跳至主要內容</a>
@@ -22,7 +27,31 @@
     
     <!-- 編輯區：補上確認後的難度、部署方式、原始碼與下載網址，再將對應 span 改為 a。 -->
     <article class="project reveal"><div class="project-info"><div class="project-top"><span class="status-label">自製靶機</span><span>CONTAINER / KUBERNETES</span></div><h3>K8s 容器逃脫靶機</h3><p class="project-description">為容器安全研討會設計的實作靶機，聚焦 Kubernetes 容器逃脫情境，探索容器與主機之間的安全邊界。</p><dl class="project-specs"><div><dt>研究主題</dt><dd>容器逃脫 / 安全邊界</dd></div><div><dt>難度</dt><dd>待補充</dd></div><div><dt>部署方式</dt><dd>待補充</dd></div><div><dt>設計筆記與解答</dt><dd>內容整理中</dd></div></dl><div class="expertise"><span class="tag">Kubernetes</span><span class="tag">Linux</span><span class="tag">Container Escape</span></div><div class="unavailable-actions" aria-label="靶機資源待補"><span class="unavailable" aria-disabled="true">原始碼 <small>待補連結</small></span><span class="unavailable" aria-disabled="true">下載靶機 <small>尚未提供</small></span></div></div>
-      <div class="project-art" role="img" aria-label="容器安全邊界研究的概念圖，不代表靶機實際架構。"><span class="project-art-label">LAB / CONTAINER BOUNDARY</span><svg width="310" height="250" viewBox="0 0 310 250" fill="none" aria-hidden="true"><path d="M30 66 155 10l125 56v117l-125 57L30 183V66Z" stroke="#81e6c2" stroke-opacity=".22"/><path d="m30 66 125 57 125-57M155 123v117" stroke="#81e6c2" stroke-opacity=".12"/><path d="M61 83 155 40l94 43v86l-94 43-94-43V83Z" stroke="#81e6c2" stroke-opacity=".28" stroke-dasharray="4 5"/><path d="m105 103 50-25 50 25v50l-50 25-50-25v-50Z" fill="#192e24" stroke="#81e6c2" stroke-width="1.5"/><path d="m105 103 50 25 50-25M155 128v50m-25-87 50 25v50" stroke="#81e6c2" stroke-width="1.2"/><path d="M205 128h45v-35h30" stroke="#81e6c2" stroke-width="1.2" stroke-dasharray="3 4"/><circle cx="280" cy="93" r="5" fill="#81e6c2"/><circle cx="280" cy="93" r="12" stroke="#81e6c2" stroke-opacity=".25"/><path d="M30 183H7m273-117h23M155 10V0" stroke="#81e6c2" stroke-opacity=".5"/><text x="155" y="232" fill="#b4c6bf" text-anchor="middle" font-family="Consolas,monospace" font-size="12" letter-spacing="2">ISOLATION / EXPLORATION</text></svg><span class="project-art-caption">UNDERSTAND WHAT LIES<br>BEYOND THE CONTAINER.</span></div>
+      <div class="project-art container-boundary-art" role="img" aria-label="容器安全邊界研究概念圖：Kubernetes 節點裡的 Pod 包含容器，容器內執行應用程式。容器隔離限制工作負載可見與可用的資源，但容器仍共用節點的 Linux 核心。此圖不是靶機實際部署架構。">
+        <span class="project-art-label">LAB / CONTAINER BOUNDARY</span>
+        <svg width="350" height="318" viewBox="0 0 350 318" fill="none" aria-hidden="true" focusable="false" font-family="system-ui, sans-serif">
+          <!-- Node and Pod are deployment layers; the highlighted dashed frame is container isolation. -->
+          <rect x="2" y="3" width="346" height="312" rx="15" fill="#13231d" stroke="#628678" stroke-width="1.5"/>
+          <path d="M21 29h19v14H21zm0 5h19m-14 4h1" stroke="#b4c6bf" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="50" y="40" fill="#edf8f1" font-size="20" font-weight="700">Kubernetes 節點</text>
+          <rect x="18" y="61" width="314" height="184" rx="12" fill="#182c24" stroke="#577a6c" stroke-width="1.5"/>
+          <text x="33" y="89" fill="#d3e5db" font-size="19" font-weight="650">Pod</text>
+          <rect x="34" y="103" width="282" height="127" rx="11" fill="#19392c" stroke="#81e6c2" stroke-width="2" stroke-dasharray="6 4"/>
+          <g stroke="#93f2d0" stroke-width="1.8" stroke-linejoin="round">
+            <path d="m52 132 14-7 14 7v16l-14 7-14-7z"/>
+            <path d="m52 132 14 7 14-7m-14 7v16m-7-26 14 7"/>
+          </g>
+          <text x="92" y="141" fill="#f2fbf6" font-size="21" font-weight="700">容器</text>
+          <text x="300" y="139" fill="#9fead0" text-anchor="end" font-size="17">隔離邊界</text>
+          <rect x="51" y="170" width="248" height="41" rx="6" fill="#10281f" stroke="#548877"/>
+          <path d="m66 185 5 5-5 5m9 0h7" stroke="#9fead0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="91" y="196" fill="#e0f1e8" font-size="18">應用程式程序</text>
+          <rect x="18" y="258" width="314" height="39" rx="7" fill="#243329" stroke="#74867d"/>
+          <path d="M34 270h16v15H34zm4-3v3m7-3v3m-7 15v3m7-3v3m-14-13h3m-3 5h3m16-5h3m-3 5h3" stroke="#cbdcd2" stroke-width="1.4" stroke-linecap="round"/>
+          <text x="61" y="284" fill="#e0eee5" font-size="19" font-weight="600">共用 Linux 核心</text>
+        </svg>
+        <span class="project-art-caption">虛線：容器隔離邊界<br>概念圖，非實際部署架構</span>
+      </div>
     </article><div class="future-project"><span class="plus" aria-hidden="true">+</span><p><strong>下一個實驗，留在這裡。</strong> 更多自製靶機與專案的位置已保留。</p><span class="mono">RESERVED / NEXT LAB</span></div>
   </div></section><nav class="wrap page-step" aria-label="相鄰頁面"><a href="about.html"><span aria-hidden="true">←</span> 關於我</a><a href="writing.html">研究與筆記 <span aria-hidden="true">→</span></a></nav>
 </main>
